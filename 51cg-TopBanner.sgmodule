@@ -1,11 +1,12 @@
 #!name=51cg 文章顶部和底部广告隐藏
-#!desc=隐藏列表广告卡片和文章顶部、底部广告，保留普通文章及图片。
-#!version=1.3.0
+#!desc=隐藏首页底部横幅、列表广告卡片和文章顶部、底部广告，保留普通文章及图片。
+#!version=1.4.0
 
 [Body Rewrite]
 http-response ^https://51cg1\.com(:443)?/archives/[0-9]+/?([?#].*)?$ (?i)<a\s+(?=[^>]*\s?data-ad_slot_key=["']article_(top|bottom)_ads["'])[^>]*>\s*<img\s+[^>]*>\s*</a\s*> <template></template>
 http-response ^https://51cg1\.com(:443)?/archives/[0-9]+/?([?#].*)?$ (?i)</head\s*> <style>a[data-ad_slot_key=article_top_ads],a[data-ad_slot_key=article_bottom_ads],a[data-event=ad_click][data-ad_type=banner],img[id^=article-top-banner-],img[id^=article-bottom-ads-]{display:none!important}</style></head>
-http-response ^https://51cg1\.com(:443)?/[^?#.]*([?#].*)?$ (?i)</head\s*> <style>article.ad-item,article:has(>a[data-event=ad_click][data-ad_slot_key=post_list]){display:none!important}</style></head>
+http-response ^https://51cg1\.com(:443)?/[^?#.]*([?#].*)?$ (?i)<a\s+(?=[^>]*\s?data-ad_slot_key=["']horizontal_ads["'])[^>]*>\s*<img\s+[^>]*>\s*</a\s*> <template></template>
+http-response ^https://51cg1\.com(:443)?/[^?#.]*([?#].*)?$ (?i)</head\s*> <style>a[data-ad_slot_key=horizontal_ads],img[id^=horizontal-block-],article.ad-item,article:has(>a[data-event=ad_click][data-ad_slot_key=post_list]){display:none!important}</style></head>
 
 [MITM]
 hostname = %APPEND% 51cg1.com
