@@ -1,0 +1,6 @@
+#!name=红果 03 · 广告图片
+#!desc=第3轮起启用。仅拦截 *-ad-sign.byteimg.com，同域名的其他应用也受影响。
+#!version=1.0.0
+
+[Rule]
+DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT,extended-matching

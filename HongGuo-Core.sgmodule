@@ -1,0 +1,6 @@
+#!name=红果 01 · 广告接口
+#!desc=第1轮起启用。仅拦截 ads*-normal-*.zijieapi.com，同域名的其他应用也受影响。
+#!version=1.0.0
+
+[Rule]
+DOMAIN-WILDCARD,ads*-normal-*.zijieapi.com,REJECT,extended-matching

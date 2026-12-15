@@ -1,0 +1,6 @@
+#!name=红果 02 · 广告视频
+#!desc=第2轮起启用。仅拦截 *-reading-ad.qznovelvod.com，同域名的其他应用也受影响。
+#!version=1.0.0
+
+[Rule]
+DOMAIN-WILDCARD,*-reading-ad.qznovelvod.com,REJECT,extended-matching
