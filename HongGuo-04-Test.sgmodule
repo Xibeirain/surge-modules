@@ -1,8 +1,10 @@
 #!name=红果 04 · 小游戏素材测试
-#!desc=仅测试三个 mgsdk 图片主机，可能影响其他应用。无效或图片异常请取消勾选。
-#!version=0.1.0
+#!desc=v0.2.0 保留三个图片主机，新增两个视频主机。可能影响正常视频，异常时取消勾选。
+#!version=0.2.0
 
 [Rule]
 DOMAIN,p3-mgsdk-sign.byteimg.com,REJECT,extended-matching
 DOMAIN,p6-mgsdk-sign.byteimg.com,REJECT,extended-matching
 DOMAIN,p9-mgsdk-sign.byteimg.com,REJECT,extended-matching
+DOMAIN,v95-aw-default.365yg.com,REJECT,extended-matching
+DOMAIN,v95-zjjx2tc-default.365yg.com,REJECT,extended-matching
