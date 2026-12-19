@@ -1,6 +1,6 @@
 #!name=红果 04 · 小游戏素材测试
-#!desc=v0.3.0 新增测试 v11-default.365yg.com。可能影响正常视频，异常时取消勾选。
-#!version=0.3.0
+#!desc=v0.4.0 新增测试 v95-se-zjwztc-default.365yg.com。可能影响正常视频，异常时取消勾选。
+#!version=0.4.0
 
 [Rule]
 DOMAIN,p3-mgsdk-sign.byteimg.com,REJECT,extended-matching
@@ -9,3 +9,4 @@ DOMAIN,p9-mgsdk-sign.byteimg.com,REJECT,extended-matching
 DOMAIN,v95-aw-default.365yg.com,REJECT,extended-matching
 DOMAIN,v95-zjjx2tc-default.365yg.com,REJECT,extended-matching
 DOMAIN,v11-default.365yg.com,REJECT,extended-matching
+DOMAIN,v95-se-zjwztc-default.365yg.com,REJECT,extended-matching
